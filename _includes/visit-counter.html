@@ -1,0 +1,14 @@
+{%- comment -%}
+  Counts visits with MapMyVisitors when `visit_counter` is set in
+  _config.yml, and says so in a note, as the terms of MapMyVisitors ask.
+  The script finds itself by the id "mapmyvisitors" and builds its map
+  right after itself, so the map stays inside the hidden element. The
+  visit is still counted, because the script counts it as soon as it
+  loads.
+{%- endcomment -%}
+{%- assign t = site.data.i18n[page.lang] -%}
+{%- capture policy_link -%}<a href="https://mapmyvisitors.com/b/policy">MapMyVisitors</a>{%- endcapture %}
+<p class="visit-note">{{ t.visit_note | replace: "%s", policy_link }}</p>
+<div hidden>
+  <script async id="mapmyvisitors" src="https://mapmyvisitors.com/map.js?d={{ site.visit_counter.id }}"></script>
+</div>

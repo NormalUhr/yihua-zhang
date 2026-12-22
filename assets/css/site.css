@@ -670,38 +670,26 @@ ol {
   color: var(--color-accent);
 }
 
-/* The visitor map at the bottom of every page. The MapMyVisitors script
-   makes the map as wide as this element when the page loads. */
-.visitor-map {
-  width: min(100%, 300px);
+/* The note about the visit counter at the bottom of every page. */
+.visit-note {
+  color: var(--color-secondary);
+  font-size: var(--size-date);
 }
 
-.footer .links + .visitor-map {
-  margin-top: 1.5rem;
+.footer .links + .visit-note {
+  margin-top: 1rem;
 }
 
-/* On the homepage the footer holds only the visitor map. While the map is
-   missing, for example because a browser extension blocks it, the divider
-   stays hidden. */
-.page-home .footer:not(:has(#mapmyvisitors-widget)) {
-  border-top-color: transparent;
+.visit-note a {
+  text-decoration: underline;
+  text-decoration-thickness: 1px;
+  text-underline-offset: 0.22em;
+  text-decoration-color: var(--color-text-underline);
 }
 
-.visitor-map .mpmvs {
-  font-family: var(--font-body);
-}
-
-/* The background image of the map has two zoom buttons drawn in its
-   bottom left corner. They do nothing, so a patch of the page color
-   covers them. */
-.visitor-map .mapmyvisitors-map::after {
-  content: "";
-  position: absolute;
-  bottom: 0;
-  left: 0;
-  width: 24px;
-  height: 40px;
-  background: var(--color-background);
+.visit-note a:hover {
+  color: var(--color-accent);
+  text-decoration-color: var(--color-accent-underline);
 }
 
 /* ==========================================================================

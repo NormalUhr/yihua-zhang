@@ -1,6 +1,8 @@
 # Interface text for each language. Page text lives in the Markdown files.
 # `date_format` uses Ruby strftime codes: "%b %Y" gives "Nov 2026".
 # In `qr_alt`, %s stands for the label of a link that shows a QR code.
+# In `visit_note`, %s stands for a link to the privacy policy of
+# MapMyVisitors.
 
 en:
   html_lang: en
@@ -16,6 +18,7 @@ en:
   qr_alt: "%s QR code"
   close: Close
   photo_alt: Photo of Yihua Zhang
+  visit_note: This site counts visits with %s.
 
 zh:
   html_lang: zh-Hans
@@ -31,3 +34,4 @@ zh:
   qr_alt: "%s二维码"
   close: 关闭
   photo_alt: 张逸骅的照片
+  visit_note: 本站使用 %s 统计访问量。

@@ -53,11 +53,13 @@ The photo at the top right of the homepage intro is `assets/img/vanishing_me.jpg
 
 `_data/links.yml` lists the links under the intro, in the order the homepage shows them. The comments at the top of the file explain each field. The WeChat entry has `qr` in place of `url`. Its link shows the QR code image `assets/img/Wechat.jpg` over the page, so that visitors can scan it with WeChat. To change the QR code, replace that file with the new image and keep the file name.
 
-## Change the visitor map
+## Change the visit counter
 
-The map at the bottom of every page comes from MapMyVisitors. The `visitor_map` setting in `_config.yml` holds the `id` of this site, which is the value after `d=` in the embed code that MapMyVisitors gives. The visitor statistics are at https://mapmyvisitors.com/web/1ca71. `_includes/visitor-map.html` sets the colors of the map, and `assets/css/site.css` sets its width. To show no map, delete the `visitor_map` setting and restart the server.
+MapMyVisitors counts the visits to every page. The `visit_counter` setting in `_config.yml` holds the `id` of this site, which is the value after `d=` in the embed code that MapMyVisitors gives. The visitor statistics, with a map of where the visitors come from, are at https://mapmyvisitors.com/web/1ca71. Anyone who has that address can see them.
 
-Each visit loads the map's script from mapmyvisitors.com, and that script loads jQuery from code.jquery.com, so both services receive the visitor's IP address. A browser with a tracker blocker may block the map. Such a visitor sees no map and is not counted.
+`_includes/visit-counter.html` loads the script of MapMyVisitors inside a hidden element. The script counts the visit, and the map that it draws stays hidden. The same file adds a note at the bottom of every page that says the site counts visits with MapMyVisitors, because the terms of MapMyVisitors ask the site to tell its visitors. The text of the note is `visit_note` in `_data/i18n.yml`. To stop counting, delete the `visit_counter` setting and restart the server. The note then disappears too. Commit 180842e has a version of the site that shows the map at the bottom of every page, in the colors of the site.
+
+Each visit loads the script from mapmyvisitors.com, and that script loads jQuery from code.jquery.com, so both services receive the visitor's IP address. A browser with a tracker blocker may block the script. Such a visitor is not counted.
 
 ## Change the featured articles
 

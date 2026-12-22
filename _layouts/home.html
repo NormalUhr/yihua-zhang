@@ -35,9 +35,9 @@ layout: base
       <p class="excerpt">{{ essay.summary }}</p>
     </section>
   </main>
-  {%- if site.visitor_map %}
+  {%- if site.visit_counter %}
   <footer class="footer">
-    {% include visitor-map.html %}
+    {% include visit-counter.html %}
   </footer>
   {%- endif %}
 </div>
