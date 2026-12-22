@@ -1,0 +1,24 @@
+# Netlify redirects for addresses of the previous academic site.
+# The first matching rule wins. Files under /assets/ and the CV PDFs are
+# still served at their old addresses.
+
+/publications/   https://scholar.google.com/citations?user=ui-pcWgAAAAJ   301
+
+/blog/2022/trojan-lth-cvpr22/               https://github.com/VITA-Group/Backdoor-LTH   301
+/blog/2022/bip-neurips22/                   https://arxiv.org/abs/2210.04092             301
+/blog/2022/fairness-reprogramming-neurips22/  https://arxiv.org/abs/2209.10222           301
+/blog/           https://normaluhr.github.io/en/          301
+/blog/*          https://normaluhr.github.io/en/          301
+/feed.xml        https://normaluhr.github.io/rss.xml      301
+
+/research/       /   301
+/cv/             /   301
+/photos/         /   301
+/collaboration/  /   301
+/repositories/   /   301
+/teaching/       /   301
+/projects/       /   301
+/projects/*      /   301
+/news/*          /   301
+/bibliography/*  /   301
+/_pages/*        /   301

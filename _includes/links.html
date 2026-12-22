@@ -1,0 +1,33 @@
+{%- comment -%}
+  The personal links from _data/links.yml. With `footer=true`, only the
+  links marked `footer: true`. A link with `qr` points to its image, and
+  the script opens the image in a dialog over the page instead.
+{%- endcomment -%}
+{%- assign t = site.data.i18n[page.lang] -%}
+{%- assign label_key = "label_" | append: page.lang -%}
+{%- assign url_key = "url_" | append: page.lang -%}
+{%- assign has_qr = false -%}
+<ul class="links">
+  {%- for link in site.data.links -%}
+    {%- if include.footer and link.footer != true -%}{%- continue -%}{%- endif -%}
+    {%- assign label = link[label_key] | default: link.label -%}
+    {%- if link.qr -%}
+      {%- assign has_qr = true -%}
+      {%- assign qr_image = link.qr | relative_url -%}
+      {%- assign qr_label = t.qr_alt | replace: "%s", label %}
+  <li>
+    <a href="{{ qr_image }}" data-qr="qr-{{ forloop.index }}">{{ label }}</a>
+    <dialog id="qr-{{ forloop.index }}" class="qr" aria-label="{{ qr_label }}" autofocus>
+      <img src="{{ qr_image }}" alt="{{ qr_label }}" loading="lazy">
+      <form method="dialog"><button>{{ t.close }}</button></form>
+    </dialog>
+  </li>
+    {%- else -%}
+      {%- assign url = link[url_key] | default: link.url %}
+  <li><a href="{{ url }}"{% if link.primary %} class="link-primary"{% endif %}>{{ label }}</a></li>
+    {%- endif -%}
+  {%- endfor %}
+</ul>
+{%- if has_qr %}
+<script>{% include qr-dialog.js %}</script>
+{%- endif %}

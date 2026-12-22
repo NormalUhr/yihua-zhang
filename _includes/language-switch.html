@@ -1,0 +1,13 @@
+{%- include translation.html -%}
+<nav class="language-switch" aria-label="{{ site.data.i18n[page.lang].language_nav }}">
+  {%- for language in site.data.i18n -%}
+    {%- assign code = language[0] -%}
+    {%- assign strings = language[1] -%}
+    {%- unless forloop.first %}<span class="language-separator" aria-hidden="true">/</span>{% endunless -%}
+    {%- if code == page.lang -%}
+      <span class="language-current" lang="{{ strings.html_lang }}">{{ strings.language_label }}</span>
+    {%- else -%}
+      <a href="{{ translation.url | relative_url }}" lang="{{ strings.html_lang }}" hreflang="{{ strings.html_lang }}">{{ strings.language_label }}</a>
+    {%- endif -%}
+  {%- endfor -%}
+</nav>

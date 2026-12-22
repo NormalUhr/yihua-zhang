@@ -1,0 +1,19 @@
+{%- comment -%}
+  Sets `translation` to the same page in the other language, or to that
+  language's homepage when there is none, and `has_translation` accordingly.
+  English pages live at /path/, Chinese pages at /zh/path/.
+{%- endcomment -%}
+{%- if page.lang == "zh" -%}
+  {%- assign translation_lang = "en" -%}
+  {%- assign translation_url = page.url | remove_first: "/zh" -%}
+{%- else -%}
+  {%- assign translation_lang = "zh" -%}
+  {%- assign translation_url = page.url | prepend: "/zh" -%}
+{%- endif -%}
+{%- assign translation = site.pages | where: "url", translation_url | first -%}
+{%- if translation -%}
+  {%- assign has_translation = true -%}
+{%- else -%}
+  {%- assign has_translation = false -%}
+  {%- assign translation = site.pages | where: "url", site.data.i18n[translation_lang].home_url | first -%}
+{%- endif -%}

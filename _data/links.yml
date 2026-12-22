@@ -1,0 +1,35 @@
+# Personal links, shown in this order under the introduction.
+# `label` and `url` apply to both languages; `label_zh`, `url_en` and so on
+# override them for one language.
+# `primary: true` gives a link the accent color.
+# `footer: true` also shows it at the bottom of the essay pages.
+# `qr` takes the place of `url` for an account that people add by scanning
+# a QR code. The link then shows that image over the page.
+
+- label_en: Blog
+  label_zh: 博客
+  url_en: https://normaluhr.github.io/en/
+  url_zh: https://normaluhr.github.io/zh/
+  primary: true
+  footer: true
+
+- label: Google Scholar
+  url: https://scholar.google.com/citations?user=ui-pcWgAAAAJ
+  footer: true
+
+- label: GitHub
+  url: https://github.com/NormalUhr
+
+- label: LinkedIn
+  url: https://www.linkedin.com/in/zhangyihua
+
+- label: X
+  url: https://x.com/zyh2022
+
+- label_en: WeChat
+  label_zh: 微信
+  qr: /assets/img/Wechat.jpg
+
+- label_en: Email
+  label_zh: 邮件
+  url: mailto:zhan1908@msu.edu

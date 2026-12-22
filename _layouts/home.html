@@ -1,0 +1,41 @@
+---
+layout: base
+---
+{%- assign t = site.data.i18n[page.lang] -%}
+{%- assign essay = site.pages | where: "url", page.essay | first -%}
+<div class="page page-home">
+  <header class="masthead">
+    <h1 class="name"><span class="name-text">{{ t.name }}</span></h1>
+    {% include language-switch.html %}
+  </header>
+
+  <main>
+    <div class="intro">
+      {%- if site.photo %}
+      <img class="photo" src="{{ site.photo.src | relative_url }}" width="{{ site.photo.width }}" height="{{ site.photo.height }}" alt="{{ t.photo_alt }}" decoding="async">
+      {%- endif %}
+      {{ content }}
+      {% include links.html %}
+    </div>
+
+    <section class="section" aria-labelledby="selected-writing">
+      <div class="section-head">
+        <h2 id="selected-writing">{{ t.selected_writing }}</h2>
+        <a class="section-link" href="{{ site.blog_url }}/{{ page.lang }}/articles/">{{ t.all_articles }}</a>
+      </div>
+      <p class="series">{{ page.series | markdownify | remove: "<p>" | remove: "</p>" | strip }}</p>
+      {% include featured.html %}
+    </section>
+
+    <section class="section" aria-labelledby="why-i-write">
+      <div class="section-head">
+        <h2 id="why-i-write"><a href="{{ essay.url | relative_url }}">{{ essay.title }}</a></h2>
+        <a class="section-link" href="{{ essay.url | relative_url }}">{{ t.read_essay }}</a>
+      </div>
+      <p class="excerpt">{{ essay.summary }}</p>
+    </section>
+  </main>
+</div>
+{%- if site.effects.size > 0 %}
+<script>{% include home-effects.js %}</script>
+{%- endif %}

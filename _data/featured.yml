@@ -1,0 +1,44 @@
+# Featured articles on the homepage, shown in this order.
+# Only the first `featured_count` entries (see _config.yml) appear.
+#
+# Each entry links to {blog_url}/en/p/{slug}/ and {blog_url}/zh/p/{slug}/.
+# For an article that lives elsewhere, add `url_en` and `url_zh`.
+# The titles are copied from the English and Chinese articles on the blog.
+# A Chinese title breaks only at punctuation and spaces where it can. In a
+# long run of characters without punctuation, \u200B (a zero-width space)
+# marks the place where the line may break.
+
+- slug: trainer-generator-consistency
+  date: "2026-11-16"
+  title_en: "Everything You Need to Know About Trainer-Generator Mismatch: Sources, Monitoring, Zero-Difference Tests, and Debugging"
+  title_zh: "关于 Trainer-Generator Mismatch，你需要知道的一切：差异来源、监控、零差异测试与故障调试"
+
+- slug: kl-gradient
+  date: "2026-11-11"
+  title_en: "Why Does an Unbiased KL Estimate Not Give the Right Gradient? From Common KL Estimators to the Trainer-Generator Constraint in Asynchronous RL"
+  title_zh: "无偏的 KL 估计，为什么给不出正确的梯度？从常见的 KL Estimator 到异步 RL 的 trainer-generator 约束"
+
+- slug: score-function-centering-kl
+  date: "2026-10-11"
+  title_en: "Score Function Centering: Why a Stale Rollout Does Not Have to Be Importance Sampled"
+  title_zh: "Score Function Centering：为什么 stale rollout 不一定需要 Importance Sampling"
+
+- slug: score-function-centering
+  date: "2026-10-08"
+  title_en: "Score Function Centering Made Simple: Understanding Trainer-Generator Mismatch in Async RL from the Score Function"
+  title_zh: "Score Function Centering 深入浅出：从 Score Function 理解异步 RL 中的 Trainer-Generator Mismatch"
+
+- slug: vogel-im-kafig
+  date: "2026-02-13"
+  title_en: "Vogel im Käfig: How Sawano Builds Hope and Despair from the Smallest Interval"
+  title_zh: "《Vogel im Käfig》音乐解构：泽野弘之如何用最小的音程\u200B构造希望与绝望"
+
+- slug: grpo-dapo-gspo
+  date: "2025-08-08"
+  title_en: "From GRPO to DAPO and GSPO: What, Why and How"
+  title_zh: "GRPO 的进化之路：从 GRPO 走向 DAPO 和 GSPO"
+
+- slug: grpo
+  date: "2025-02-07"
+  title_en: "DeepSeek-R1 Dissection: Understanding PPO & GRPO Without Any Prior Reinforcement Learning Knowledge"
+  title_zh: "DeepSeek-R1 技术剖析：没有强化学习基础也能看懂的 PPO & GRPO"

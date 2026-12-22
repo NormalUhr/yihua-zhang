@@ -1,32 +1,52 @@
-    <!-- Metadata, OpenGraph and Schema.org -->
-    {% include metadata.html %}
-
-    <!-- Bootstrap & MDB -->
-    <link href="https://cdn.jsdelivr.net/npm/bootstrap@{{ site.bootstrap.version }}/dist/css/bootstrap.min.css" rel="stylesheet" integrity="{{ site.bootstrap.integrity.css }}" crossorigin="anonymous">
-    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/mdbootstrap@{{ site.mdb.version }}/css/mdb.min.css" integrity="{{ site.mdb.integrity.css }}" crossorigin="anonymous" />
-
-    <!-- Fonts & Icons -->
-    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@{{ site.fontawesome.version }}/css/all.min.css" integrity="{{ site.fontawesome.integrity }}" crossorigin="anonymous">
-    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/academicons@{{ site.academicons.version }}/css/academicons.min.css" integrity="{{ site.academicons.integrity }}" crossorigin="anonymous">
-    <link rel="stylesheet" type="text/css" href="https://fonts.googleapis.com/css?family=Roboto:300,400,500,700|Roboto+Slab:100,300,400,500,700|Material+Icons">
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
-
-    <!-- Code Syntax Highlighting -->
-    <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/jwarby/jekyll-pygments-themes@master/{{ site.highlight_theme_light | append: '.css' }}" media="none" id="highlight_theme_light" />
-
-    <!-- Styles -->
-    {% if site.icon.size < 3 %}
-    <link rel="shortcut icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>{{ site.icon }}</text></svg>">
-    {% elsif site.icon != blank %}
-    <link rel="shortcut icon" href="{{ site.icon | prepend: '/assets/img/' | relative_url}}"/>
-    {% endif %}
-    <link rel="stylesheet" href="{{ '/assets/css/main.css' | relative_url }}">
-    <link rel="canonical" href="{{ page.url | replace:'index.html','' | absolute_url }}">
-    
-    <!-- Dark Mode -->
-    {% if site.enable_darkmode %}
-    <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/jwarby/jekyll-pygments-themes@master/{{ site.highlight_theme_dark | append: '.css' }}" media="none" id="highlight_theme_dark" />
-
-    <script src="{{ '/assets/js/theme.js' | relative_url }}"></script>
-    <script src="{{ '/assets/js/dark_mode.js' | relative_url }}"></script>
-    {% endif %}
+{%- assign t = site.data.i18n[page.lang] -%}
+{%- include translation.html -%}
+{%- if page.title == t.name -%}
+  {%- assign full_title = t.name -%}
+{%- else -%}
+  {%- capture full_title -%}{{ page.title }} · {{ t.name }}{%- endcapture -%}
+{%- endif -%}
+{%- assign description = page.description | default: page.summary -%}
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{{ full_title | escape }}</title>
+{%- if description %}
+<meta name="description" content="{{ description | strip_newlines | escape }}">
+{%- endif %}
+<meta name="author" content="{{ site.author }}">
+{%- if page.noindex %}
+<meta name="robots" content="noindex">
+{%- else %}
+<link rel="canonical" href="{{ page.url | absolute_url }}">
+{%- if has_translation %}
+<link rel="alternate" hreflang="{{ t.html_lang }}" href="{{ page.url | absolute_url }}">
+<link rel="alternate" hreflang="{{ site.data.i18n[translation_lang].html_lang }}" href="{{ translation.url | absolute_url }}">
+<link rel="alternate" hreflang="x-default" href="{% if page.lang == 'en' %}{{ page.url | absolute_url }}{% else %}{{ translation.url | absolute_url }}{% endif %}">
+{%- endif %}
+<meta property="og:type" content="{% if page.layout == 'home' %}website{% else %}article{% endif %}">
+<meta property="og:site_name" content="{{ t.name }}">
+<meta property="og:title" content="{{ page.title | escape }}">
+{%- if description %}
+<meta property="og:description" content="{{ description | strip_newlines | escape }}">
+{%- endif %}
+<meta property="og:url" content="{{ page.url | absolute_url }}">
+<meta property="og:locale" content="{{ t.og_locale }}">
+{%- if has_translation %}
+<meta property="og:locale:alternate" content="{{ site.data.i18n[translation_lang].og_locale }}">
+{%- endif %}
+{%- endif %}
+<meta name="theme-color" content="#fcfbf8">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>{{ site.favicon_emoji }}</text></svg>">
+{%- if site.effects contains "transitions" %}
+<style id="view-transitions" media="(prefers-reduced-motion: no-preference)">@view-transition { navigation: auto; }</style>
+{%- endif %}
+{%- if page.layout == "home" and site.effects.size > 0 %}
+<script>{% include first-visit.js %}</script>
+{%- endif %}
+{%- if page.lang == "zh" %}
+<link rel="preload" href="{{ '/assets/fonts/noto-serif-sc-headings.woff2' | relative_url }}" as="font" type="font/woff2" crossorigin>
+{%- else %}
+<link rel="preload" href="{{ '/assets/fonts/fraunces-latin.woff2' | relative_url }}" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="{{ '/assets/fonts/fraunces-italic-latin.woff2' | relative_url }}" as="font" type="font/woff2" crossorigin>
+{%- endif %}
+<link rel="preload" href="{{ '/assets/fonts/dm-sans-latin.woff2' | relative_url }}" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="{{ '/assets/css/site.css' | relative_url }}">

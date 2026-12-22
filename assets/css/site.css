@@ -1,0 +1,905 @@
+/* ==========================================================================
+   Fonts. Self-hosted under the SIL Open Font License (see assets/fonts/).
+   ========================================================================== */
+
+@font-face {
+  font-family: "Fraunces";
+  font-style: normal;
+  font-weight: 100 900;
+  font-display: swap;
+  src: url("../fonts/fraunces-latin.woff2") format("woff2");
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+@font-face {
+  font-family: "Fraunces";
+  font-style: normal;
+  font-weight: 100 900;
+  font-display: swap;
+  src: url("../fonts/fraunces-latin-ext.woff2") format("woff2");
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+@font-face {
+  font-family: "Fraunces";
+  font-style: italic;
+  font-weight: 100 900;
+  font-display: swap;
+  src: url("../fonts/fraunces-italic-latin.woff2") format("woff2");
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+@font-face {
+  font-family: "Fraunces";
+  font-style: italic;
+  font-weight: 100 900;
+  font-display: swap;
+  src: url("../fonts/fraunces-italic-latin-ext.woff2") format("woff2");
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+
+@font-face {
+  font-family: "DM Sans";
+  font-style: normal;
+  font-weight: 100 1000;
+  font-display: swap;
+  src: url("../fonts/dm-sans-latin.woff2") format("woff2");
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+@font-face {
+  font-family: "DM Sans";
+  font-style: normal;
+  font-weight: 100 1000;
+  font-display: swap;
+  src: url("../fonts/dm-sans-latin-ext.woff2") format("woff2");
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+@font-face {
+  font-family: "DM Sans";
+  font-style: italic;
+  font-weight: 100 1000;
+  font-display: swap;
+  src: url("../fonts/dm-sans-italic-latin.woff2") format("woff2");
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+@font-face {
+  font-family: "DM Sans";
+  font-style: italic;
+  font-weight: 100 1000;
+  font-display: swap;
+  src: url("../fonts/dm-sans-italic-latin-ext.woff2") format("woff2");
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+
+/* DM Sans for Latin text inside Chinese pages. The range leaves out curly
+   quotes, the em dash, the ellipsis and the middle dot, so Chinese text gets
+   the full-width forms from the Chinese font. */
+@font-face {
+  font-family: "DM Sans ZH";
+  font-style: normal;
+  font-weight: 100 1000;
+  font-display: swap;
+  src: url("../fonts/dm-sans-latin.woff2") format("woff2");
+  unicode-range: U+0000-00B6, U+00B8-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-2013, U+2015-2017, U+201E-2025, U+2027-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+
+@font-face {
+  font-family: "DM Mono";
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url("../fonts/dm-mono-latin.woff2") format("woff2");
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+@font-face {
+  font-family: "DM Mono";
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url("../fonts/dm-mono-latin-ext.woff2") format("woff2");
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+
+/* Only the characters of the Chinese name and headings. Rebuild it with
+   scripts/update-chinese-heading-font.py after changing them. */
+@font-face {
+  font-family: "Noto Serif SC Headings";
+  font-style: normal;
+  font-weight: 500;
+  font-display: swap;
+  src: url("../fonts/noto-serif-sc-headings.woff2") format("woff2");
+}
+
+/* Local fonts resized to the metrics of the web fonts, so text does not
+   move when the web fonts finish loading. */
+@font-face {
+  font-family: "Fraunces Fallback";
+  src: local("Georgia");
+  size-adjust: 99%;
+  ascent-override: 99%;
+  descent-override: 26%;
+  line-gap-override: 0%;
+}
+@font-face {
+  font-family: "DM Sans Fallback";
+  src: local("Arial");
+  size-adjust: 105.6%;
+  ascent-override: 94%;
+  descent-override: 29.4%;
+  line-gap-override: 0%;
+}
+
+/* ==========================================================================
+   Design tokens
+   ========================================================================== */
+
+:root {
+  color-scheme: light;
+
+  --color-background: #fcfbf8;
+  --color-primary: #201f1d;
+  --color-text: #30302e;
+  --color-secondary: #6b6863;
+  --color-accent: #a03b28;
+  --color-divider: #d9d6ce;
+  --color-accent-underline: color-mix(in srgb, var(--color-accent) 35%, transparent);
+  --color-text-underline: color-mix(in srgb, var(--color-text) 30%, transparent);
+  --color-shimmer: color-mix(in srgb, var(--color-secondary) 30%, var(--color-background));
+
+  --font-display: "Fraunces", "Fraunces Fallback", Georgia, "Times New Roman", serif;
+  --font-body: "DM Sans", "DM Sans Fallback", "Helvetica Neue", Arial, sans-serif;
+  --font-mono: "DM Mono", ui-monospace, "SF Mono", Menlo, Consolas, monospace;
+
+  /* Sizes grow linearly from a 390px to a 1280px wide viewport. */
+  --size-name: clamp(2.625rem, 1.8034rem + 3.3708vw, 4.5rem);
+  --size-page-title: clamp(2.375rem, 1.882rem + 2.0225vw, 3.5rem);
+  --size-heading: clamp(1.5625rem, 1.316rem + 1.0112vw, 2.125rem);
+  --size-intro: clamp(1.125rem, 1.0154rem + 0.4494vw, 1.375rem);
+  --size-article: clamp(1.09375rem, 1.0253rem + 0.2809vw, 1.25rem);
+  --size-body: clamp(1.09375rem, 1.039rem + 0.2247vw, 1.21875rem);
+  --size-series: clamp(1rem, 0.9452rem + 0.2247vw, 1.125rem);
+  --size-links: clamp(1rem, 0.9726rem + 0.1124vw, 1.0625rem);
+  --size-small: clamp(0.875rem, 0.8476rem + 0.1124vw, 0.9375rem);
+  --size-date: clamp(0.78125rem, 0.7402rem + 0.1685vw, 0.875rem);
+
+  --gutter: 22px;
+  --space-top: clamp(2.5rem, 1.4045rem + 4.4944vw, 5.5rem);
+  --space-bottom: clamp(4.5rem, 3.6236rem + 3.5955vw, 6.5rem);
+  --space-section: clamp(4.5rem, 3.4045rem + 4.4944vw, 7rem);
+
+  --width-home: 744px;
+  --width-reading: 680px;
+
+  --transition: 150ms ease;
+}
+
+:root:lang(zh) {
+  --font-display: "Noto Serif SC Headings", "Fraunces", "Noto Serif SC", "Source Han Serif SC", "Noto Serif CJK SC", "Songti SC", "STSong", serif;
+  --font-body: "DM Sans ZH", "Source Han Sans SC", "Noto Sans SC", "Noto Sans CJK SC", "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", sans-serif;
+}
+
+/* ==========================================================================
+   Base
+   ========================================================================== */
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html {
+  -webkit-text-size-adjust: 100%;
+  text-size-adjust: 100%;
+}
+
+body {
+  margin: 0;
+  background: var(--color-background);
+  color: var(--color-text);
+  font-family: var(--font-body);
+  font-size: 1rem;
+  line-height: 1.6;
+  text-rendering: optimizeLegibility;
+  overflow-wrap: break-word;
+}
+
+h1,
+h2 {
+  margin: 0;
+  color: var(--color-primary);
+  font-family: var(--font-display);
+  font-weight: 400;
+}
+
+p {
+  margin: 0;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+  transition: color var(--transition), text-decoration-color var(--transition);
+}
+
+a:focus-visible {
+  outline: 2px solid var(--color-accent);
+  outline-offset: 3px;
+}
+
+strong {
+  font-weight: 600;
+}
+
+:lang(zh) em {
+  font-style: normal;
+}
+
+code {
+  font-family: var(--font-mono);
+  font-size: 0.86em;
+}
+
+ul,
+ol {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+/* Links inside running text */
+.prose a,
+.series a,
+.link-primary {
+  color: var(--color-accent);
+  text-decoration: underline;
+  text-decoration-thickness: 1px;
+  text-underline-offset: 0.22em;
+  text-decoration-color: var(--color-accent-underline);
+}
+
+.prose a:hover,
+.series a:hover,
+.link-primary:hover {
+  text-decoration-color: currentColor;
+}
+
+/* ==========================================================================
+   Page frame
+   ========================================================================== */
+
+.page {
+  margin-inline: auto;
+  padding: var(--space-top) var(--gutter) var(--space-bottom);
+}
+
+.page-home {
+  max-width: calc(var(--width-home) + 2 * var(--gutter));
+}
+
+.page-reading {
+  max-width: calc(var(--width-reading) + 2 * var(--gutter));
+}
+
+.language-switch {
+  flex: none;
+  margin-left: auto;
+  color: var(--color-secondary);
+  font-size: var(--size-small);
+  white-space: nowrap;
+}
+
+.language-switch a:hover {
+  color: var(--color-accent);
+}
+
+.language-current {
+  color: var(--color-primary);
+}
+
+.language-separator {
+  margin-inline: 0.45em;
+  color: var(--color-divider);
+}
+
+/* ==========================================================================
+   Homepage
+   ========================================================================== */
+
+.masthead {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 0.5rem 1rem;
+}
+
+.name {
+  font-size: var(--size-name);
+  line-height: 1.05;
+  letter-spacing: -0.01em;
+}
+
+/* Keeps the English name on one line beside the language switch on
+   narrow phones. */
+.name:lang(en) {
+  font-size: min(var(--size-name), 10.5vw);
+}
+
+/* flow-root keeps the floated photo inside the intro. */
+.intro {
+  display: flow-root;
+  margin-top: clamp(1.5rem, 1.1348rem + 1.4981vw, 2.5rem);
+}
+
+/* The photo floats at the top right of the intro. Its top margin lines it
+   up with the top of the first line of text. It takes at most 30% of the
+   column, so on a phone the text beside it keeps most of the width. */
+.photo {
+  float: right;
+  width: min(13rem, 30%);
+  height: auto;
+  margin: calc(0.4 * var(--size-intro)) 0 0.75rem clamp(1.25rem, 0.9213rem + 1.3483vw, 2rem);
+  border-radius: 6px;
+}
+
+.intro p {
+  color: var(--color-primary);
+  font-size: var(--size-intro);
+  line-height: 1.5;
+  text-wrap: pretty;
+}
+
+.intro p + p {
+  margin-top: 0.85em;
+}
+
+:lang(zh) .intro p {
+  line-height: 1.75;
+}
+
+.intro strong {
+  font-weight: 520;
+}
+
+.intro p a {
+  text-decoration: underline;
+  text-decoration-thickness: 1px;
+  text-underline-offset: 0.22em;
+  text-decoration-color: var(--color-text-underline);
+}
+
+.intro p a:hover {
+  color: var(--color-accent);
+  text-decoration-color: var(--color-accent-underline);
+}
+
+.intro em {
+  color: var(--color-secondary);
+  font-family: var(--font-display);
+  font-weight: 340;
+}
+
+/* Chinese text keeps the body font, because the display font file holds
+   only the characters of the headings. */
+:lang(zh) .intro em {
+  font-family: inherit;
+}
+
+.links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.35rem 1.5em;
+  font-size: var(--size-links);
+}
+
+.intro .links {
+  margin-top: clamp(1.375rem, 1.238rem + 0.5618vw, 1.75rem);
+}
+
+.links a:not(.link-primary):hover {
+  color: var(--color-accent);
+}
+
+/* The QR code of a link with `qr` in _data/links.yml, shown over the
+   page. */
+.qr {
+  padding: 0;
+  border: 0;
+  background: none;
+  overflow: visible;
+}
+
+/* With the autofocus attribute, the dialog itself can take focus when it
+   opens, so a click does not draw a focus ring on the button. The open
+   dialog needs no ring of its own. */
+.qr:focus {
+  outline: none;
+}
+
+/* Older browsers do not pass custom properties to ::backdrop, so the
+   color is written out. */
+.qr::backdrop {
+  background: rgb(32 31 29 / 0.55);
+}
+
+/* The width also depends on the viewport height, so the image and the
+   button fit on a phone held sideways. */
+.qr img {
+  display: block;
+  width: min(300px, 78vw, 56vh);
+  width: min(300px, 78vw, 56svh);
+  height: auto;
+  aspect-ratio: auto 3 / 4;
+  border-radius: 14px;
+  background: var(--color-divider);
+  box-shadow: 0 16px 40px rgb(0 0 0 / 0.25);
+}
+
+.qr form {
+  margin-top: 0.75rem;
+  text-align: center;
+}
+
+/* The button sits on the dimmed page, so it has its own dark background
+   to stay readable over the text behind it. */
+.qr button {
+  padding: 0.3rem 0.95rem;
+  border: 0;
+  border-radius: 999px;
+  background: rgb(32 31 29 / 0.6);
+  color: var(--color-background);
+  font: inherit;
+  font-size: var(--size-small);
+  cursor: pointer;
+  transition: background-color var(--transition);
+}
+
+.qr button:hover {
+  background: rgb(32 31 29 / 0.85);
+}
+
+.qr button:focus-visible {
+  outline: 2px solid var(--color-background);
+  outline-offset: 2px;
+}
+
+.section {
+  margin-top: var(--space-section);
+}
+
+.section-head {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 0.25rem 1rem;
+}
+
+.section-head h2 {
+  font-size: var(--size-heading);
+  line-height: 1.2;
+  text-wrap: balance;
+}
+
+.section-head h2 a:hover {
+  color: var(--color-accent);
+}
+
+.section-link {
+  margin-left: auto;
+  color: var(--color-secondary);
+  font-size: var(--size-small);
+}
+
+.section-link:hover {
+  color: var(--color-accent);
+}
+
+.series {
+  margin-top: clamp(0.625rem, 0.5337rem + 0.3745vw, 0.875rem);
+  font-size: var(--size-series);
+  line-height: 1.55;
+  text-wrap: pretty;
+}
+
+.articles {
+  margin-top: clamp(1.375rem, 1.238rem + 0.5618vw, 1.75rem);
+  border-bottom: 1px solid var(--color-divider);
+}
+
+.articles li {
+  border-top: 1px solid var(--color-divider);
+}
+
+.article {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 2.5rem;
+  padding-block: clamp(1rem, 0.9087rem + 0.3745vw, 1.125rem);
+}
+
+.article-title {
+  min-width: 0;
+  color: var(--color-primary);
+  font-size: var(--size-article);
+  line-height: 1.4;
+  text-wrap: balance;
+  transition: color var(--transition);
+}
+
+.article:hover .article-title,
+.article:focus-visible .article-title {
+  color: var(--color-accent);
+}
+
+.article-date {
+  flex: none;
+  color: var(--color-secondary);
+  font-family: var(--font-mono);
+  font-size: var(--size-date);
+  white-space: nowrap;
+}
+
+.excerpt {
+  margin-top: clamp(0.75rem, 0.6587rem + 0.3745vw, 1rem);
+  font-size: var(--size-article);
+  line-height: 1.6;
+  text-wrap: pretty;
+}
+
+/* Short Chinese text breaks at punctuation and spaces where it can, so a
+   line does not end in the middle of a word. A phrase too long for the
+   line still breaks between any two characters, and the element never
+   grows wider than its column to fit the phrase. */
+:lang(zh) :is(h1, h2, .series, .article-title, .excerpt) {
+  word-break: keep-all;
+  overflow-wrap: anywhere;
+}
+
+/* With keep-all, a "word" is a whole phrase, and pretty wrapping would move
+   an entire phrase down to fill the last line. */
+:lang(zh) :is(.series, .excerpt) {
+  text-wrap: wrap;
+}
+
+/* Longer Chinese text fills the column. Pretty wrapping in WebKit would end
+   every line of Chinese text several characters early. */
+:lang(zh) :is(.intro, .prose) p {
+  text-wrap: wrap;
+}
+
+@media (max-width: 35rem) {
+  .article {
+    flex-direction: column-reverse;
+    align-items: flex-start;
+    gap: 0.3rem;
+  }
+}
+
+/* ==========================================================================
+   Reading pages
+   ========================================================================== */
+
+.topbar {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 1.5rem;
+  padding-bottom: 1rem;
+  border-bottom: 1px solid var(--color-divider);
+}
+
+.site-name {
+  color: var(--color-primary);
+  font-family: var(--font-display);
+  font-size: clamp(1.125rem, 1.0702rem + 0.2247vw, 1.25rem);
+  line-height: 1.2;
+}
+
+.site-name:hover {
+  color: var(--color-accent);
+}
+
+.page-title {
+  margin-top: clamp(3rem, 2.4522rem + 2.2472vw, 4.5rem);
+  font-size: var(--size-page-title);
+  line-height: 1.1;
+  letter-spacing: -0.01em;
+  text-wrap: balance;
+}
+
+.prose {
+  margin-top: clamp(2rem, 1.6348rem + 1.4981vw, 3rem);
+  font-size: var(--size-body);
+  line-height: 1.6;
+}
+
+.prose p {
+  margin-bottom: 1.15em;
+  text-wrap: pretty;
+}
+
+/* The opening sentence, marked in Markdown with {: .opening} */
+.prose > .opening {
+  margin-bottom: 1.4em;
+  color: var(--color-primary);
+  font-family: var(--font-display);
+  font-size: 1.15em;
+  font-weight: 360;
+  line-height: 1.45;
+}
+
+/* The closing sentence */
+.prose > p:last-child:not(:first-child) {
+  margin-top: 2.5em;
+  margin-bottom: 0;
+}
+
+.prose code {
+  color: var(--color-primary);
+}
+
+:lang(zh) .prose {
+  line-height: 1.85;
+}
+
+/* The opening sentence breaks like the short Chinese text on the homepage. */
+:lang(zh) .prose > .opening {
+  font-family: var(--font-body);
+  font-size: 1.08em;
+  line-height: 1.75;
+  word-break: keep-all;
+}
+
+.footer {
+  margin-top: clamp(4rem, 3.4522rem + 2.2472vw, 5.5rem);
+  padding-top: 1.1rem;
+  border-top: 1px solid var(--color-divider);
+}
+
+.footer .links {
+  font-size: var(--size-small);
+}
+
+.footer .links a,
+.footer .links .link-primary {
+  color: var(--color-secondary);
+  text-decoration: none;
+}
+
+.footer .links a:hover {
+  color: var(--color-accent);
+}
+
+/* ==========================================================================
+   Motion effects. An effect is on while its name is listed under `effects`
+   in _config.yml, which adds a matching fx- class to <html>. None of them
+   runs when the visitor's system asks for reduced motion.
+   ========================================================================== */
+
+.visually-hidden {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  /* Page transitions. Each language has its own transition name for the
+     name, so the homepage name moves into the small name at the top of a
+     reading page, while switching the language fades one name into the
+     other in place. */
+  .fx-transitions :is(.name, .site-name):lang(en) {
+    view-transition-name: name-en;
+  }
+
+  .fx-transitions :is(.name, .site-name):lang(zh) {
+    view-transition-name: name-zh;
+  }
+
+  .fx-transitions .language-switch {
+    view-transition-name: language-switch;
+  }
+
+  ::view-transition-group(*) {
+    animation-duration: 0.55s;
+    animation-timing-function: cubic-bezier(0.22, 1, 0.36, 1);
+  }
+
+  /* The large and the small name differ slightly in shape, so they
+     cross-fade while the name is small: at once on the way to the
+     homepage, and at the end on the way to a reading page. */
+  :root:has(.page-home)::view-transition-old(name-en),
+  :root:has(.page-home)::view-transition-old(name-zh),
+  :root:has(.page-home)::view-transition-new(name-en),
+  :root:has(.page-home)::view-transition-new(name-zh) {
+    animation-duration: 0.15s;
+  }
+
+  :root:has(.page-reading)::view-transition-old(name-en),
+  :root:has(.page-reading)::view-transition-old(name-zh),
+  :root:has(.page-reading)::view-transition-new(name-en),
+  :root:has(.page-reading)::view-transition-new(name-zh) {
+    animation-delay: 0.3s;
+    animation-duration: 0.25s;
+  }
+
+  /* The old page fades out before the new page fades in, so the text of
+     the two pages never shows through each other. The same holds for a
+     name that has no counterpart on the other page. */
+  :root::view-transition-old(root),
+  :root::view-transition-old(*):only-child {
+    animation-delay: 0s;
+    animation-duration: 0.18s;
+  }
+
+  :root::view-transition-new(root),
+  :root::view-transition-new(*):only-child {
+    animation-delay: 0.12s;
+    animation-duration: 0.32s;
+  }
+
+  /* Entrance on the first homepage visit. The name appears from left to
+     right, then the rest of the page rises into place. */
+  .fx-entrance {
+    --entrance-rest-delay: 0.6s;
+  }
+
+  /* The links and sections wait for the streamed intro. The script sets
+     this delay to the time the stream takes. Without the script, the intro
+     appears after 1.5s, and the rest of the page follows it. */
+  .fx-entrance.fx-stream {
+    --entrance-rest-delay: 1.5s;
+  }
+
+  /* The padding, offset by the negative margin, lets the mask cover the
+     parts of the letters that reach outside the line box. It sits on an
+     inner element, so a page transition still captures the heading at its
+     own size. */
+  .fx-entrance .name-text {
+    display: inline-block;
+    margin: -0.3em -0.15em;
+    padding: 0.3em 0.15em;
+  }
+
+  .fx-entrance.first-visit .name-text {
+    animation: fx-name-in 1.2s cubic-bezier(0.22, 1, 0.36, 1) 0.1s backwards;
+  }
+
+  .fx-entrance.first-visit .language-switch {
+    animation: fx-fade-in 0.8s ease 0.6s backwards;
+  }
+
+  .fx-entrance.first-visit .photo {
+    animation: fx-fade-in 0.8s ease 0.35s backwards;
+  }
+
+  .fx-entrance.first-visit:not(.fx-stream) .intro > p {
+    animation: fx-rise-in 0.8s cubic-bezier(0.22, 1, 0.36, 1) 0.35s backwards;
+  }
+
+  .fx-entrance.first-visit .links {
+    animation: fx-rise-in 0.8s cubic-bezier(0.22, 1, 0.36, 1) var(--entrance-rest-delay) backwards;
+  }
+
+  .fx-entrance.first-visit .section {
+    animation: fx-rise-in 0.8s cubic-bezier(0.22, 1, 0.36, 1) calc(var(--entrance-rest-delay) + 0.15s) backwards;
+  }
+
+  .fx-entrance.first-visit .section + .section {
+    animation-delay: calc(var(--entrance-rest-delay) + 0.3s);
+  }
+
+  /* The intro streams in. It stays hidden until the script has split it
+     into tokens, and appears after 1.5s if the script never does. */
+  .fx-stream.first-visit .intro > p:not(.is-streaming) {
+    animation: fx-hidden 0s 1.5s backwards;
+  }
+
+  .fx-stream.first-visit .is-streaming .token {
+    animation: fx-token-in 0.5s ease-out var(--token-delay) backwards;
+  }
+
+  /* A light passes over the emphasized phrase of the intro, like the
+     "thinking" label of a chat assistant. The padding, offset by the
+     negative margin, keeps the italic letters inside the painted
+     background. */
+  .fx-shimmer .intro em {
+    margin-inline: -0.15em;
+    padding-inline: 0.15em;
+    background: linear-gradient(100deg, var(--color-secondary) 40%, var(--color-shimmer) 50%, var(--color-secondary) 60%) 100% 0 / 250% 100% no-repeat;
+    -webkit-background-clip: text;
+    background-clip: text;
+    color: transparent;
+    animation: fx-shimmer 4.2s ease-in-out calc(var(--token-delay, 0ms) + 0.5s) infinite;
+  }
+
+  .fx-shimmer .intro em::selection {
+    color: var(--color-primary);
+  }
+
+  /* The divider above an article turns accent from left to right. */
+  .fx-row-lines .articles li {
+    position: relative;
+  }
+
+  .fx-row-lines .article::before {
+    content: "";
+    position: absolute;
+    inset: -1px 0 auto;
+    height: 1px;
+    background: var(--color-accent);
+    transform: scaleX(0);
+    transform-origin: right;
+    transition: transform 0.55s cubic-bezier(0.22, 1, 0.36, 1);
+  }
+
+  .fx-row-lines .article:focus-visible::before {
+    transform: none;
+    transform-origin: left;
+  }
+
+  @media (hover: hover) {
+    .fx-row-lines .article:hover::before {
+      transform: none;
+      transform-origin: left;
+    }
+  }
+
+  .name-letter {
+    transition: font-weight 0.2s ease-out;
+  }
+}
+
+@keyframes fx-name-in {
+  from {
+    filter: blur(0.12em);
+    mask-image: linear-gradient(90deg, #000 40%, transparent 60%);
+    mask-size: 250% 100%;
+    mask-position: 100% 0;
+  }
+  to {
+    filter: blur(0);
+    mask-image: linear-gradient(90deg, #000 40%, transparent 60%);
+    mask-size: 250% 100%;
+    mask-position: 0 0;
+  }
+}
+
+@keyframes fx-fade-in {
+  from {
+    opacity: 0;
+  }
+}
+
+@keyframes fx-rise-in {
+  from {
+    opacity: 0;
+    transform: translateY(0.6rem);
+  }
+}
+
+@keyframes fx-hidden {
+  from,
+  to {
+    opacity: 0;
+  }
+}
+
+@keyframes fx-token-in {
+  from {
+    opacity: 0;
+    filter: blur(4px);
+  }
+}
+
+@keyframes fx-shimmer {
+  from {
+    background-position: 100% 0;
+  }
+  45%,
+  to {
+    background-position: 0 0;
+  }
+}

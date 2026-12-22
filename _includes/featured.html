@@ -1,0 +1,19 @@
+{%- comment -%}
+  The featured articles from _data/featured.yml, in file order.
+{%- endcomment -%}
+{%- assign t = site.data.i18n[page.lang] -%}
+{%- assign title_key = "title_" | append: page.lang -%}
+{%- assign url_key = "url_" | append: page.lang -%}
+<ol class="articles">
+  {%- for article in site.data.featured limit: site.featured_count -%}
+    {%- capture blog_url -%}{{ site.blog_url }}/{{ page.lang }}/p/{{ article.slug }}/{%- endcapture -%}
+    {%- assign url = article[url_key] | default: blog_url -%}
+    {%- assign title = article[title_key] | default: article.title_en %}
+  <li>
+    <a class="article" href="{{ url }}">
+      <span class="article-title">{{ title | escape }}</span>
+      <time class="article-date" datetime="{{ article.date | date: '%Y-%m-%d' }}">{{ article.date | date: t.date_format }}</time>
+    </a>
+  </li>
+  {%- endfor %}
+</ol>

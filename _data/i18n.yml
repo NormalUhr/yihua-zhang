@@ -1,0 +1,33 @@
+# Interface text for each language. Page text lives in the Markdown files.
+# `date_format` uses Ruby strftime codes: "%b %Y" gives "Nov 2026".
+# In `qr_alt`, %s stands for the label of a link that shows a QR code.
+
+en:
+  html_lang: en
+  og_locale: en_US
+  name: Yihua Zhang
+  home_url: /
+  language_label: EN
+  language_nav: Language
+  selected_writing: Selected writing
+  all_articles: All articles
+  read_essay: Read the essay
+  date_format: "%b %Y"
+  qr_alt: "%s QR code"
+  close: Close
+  photo_alt: Photo of Yihua Zhang
+
+zh:
+  html_lang: zh-Hans
+  og_locale: zh_CN
+  name: 张逸骅
+  home_url: /zh/
+  language_label: 中文
+  language_nav: 语言
+  selected_writing: 精选文章
+  all_articles: 全部文章
+  read_essay: 读短文
+  date_format: "%Y.%m"
+  qr_alt: "%s二维码"
+  close: 关闭
+  photo_alt: 张逸骅的照片
