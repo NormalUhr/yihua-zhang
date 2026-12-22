@@ -53,6 +53,12 @@ The photo at the top right of the homepage intro is `assets/img/vanishing_me.jpg
 
 `_data/links.yml` lists the links under the intro, in the order the homepage shows them. The comments at the top of the file explain each field. The WeChat entry has `qr` in place of `url`. Its link shows the QR code image `assets/img/Wechat.jpg` over the page, so that visitors can scan it with WeChat. To change the QR code, replace that file with the new image and keep the file name.
 
+## Change the visitor map
+
+The map at the bottom of every page comes from MapMyVisitors. The `visitor_map` setting in `_config.yml` holds the `id` of this site, which is the value after `d=` in the embed code that MapMyVisitors gives. The visitor statistics are at https://mapmyvisitors.com/web/1ca71. `_includes/visitor-map.html` sets the colors of the map, and `assets/css/site.css` sets its width. To show no map, delete the `visitor_map` setting and restart the server.
+
+Each visit loads the map's script from mapmyvisitors.com, and that script loads jQuery from code.jquery.com, so both services receive the visitor's IP address. A browser with a tracker blocker may block the map. Such a visitor sees no map and is not counted.
+
 ## Change the featured articles
 
 `_data/featured.yml` lists the articles in the order the homepage shows them. The homepage shows the first seven entries, and `featured_count` in `_config.yml` sets that number. Each entry has four fields.

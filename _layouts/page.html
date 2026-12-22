@@ -19,5 +19,8 @@ layout: base
 
   <footer class="footer">
     {% include links.html footer=true %}
+    {%- if site.visitor_map %}
+    {% include visitor-map.html %}
+    {%- endif %}
   </footer>
 </div>

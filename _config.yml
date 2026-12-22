@@ -21,6 +21,13 @@ photo:
   width: 235
   height: 262
 
+# The visitor map from MapMyVisitors at the bottom of every page. `id` is
+# the value after `d=` in the embed code that MapMyVisitors gives for this
+# site. The visitor statistics are at https://mapmyvisitors.com/web/1ca71.
+# Delete these lines to show no map.
+visitor_map:
+  id: PkqL0YMtq_NREzn8WFhDaFfgvfXnji4n6zunC06Ds-0
+
 # Motion effects. Each name turns one effect on; delete a name to turn its
 # effect off. Visitors whose system asks for reduced motion see none of them.
 #   transitions  Pages fade into each other, and the name moves between pages.

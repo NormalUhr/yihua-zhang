@@ -1,0 +1,10 @@
+{%- comment -%}
+  The visitor map from MapMyVisitors, shown when `visitor_map` is set in
+  _config.yml. The script finds itself by the id "mapmyvisitors" and puts
+  the map right after itself, as wide as this element. The colors in its
+  address follow the palette in assets/css/site.css: `co` is the
+  background, `cl` the land and `ct` the text.
+{%- endcomment -%}
+<div class="visitor-map">
+  <script async id="mapmyvisitors" src="https://mapmyvisitors.com/map.js?d={{ site.visitor_map.id }}&amp;w=a&amp;co=fcfbf8&amp;cl=d9d6ce&amp;ct=6b6863"></script>
+</div>

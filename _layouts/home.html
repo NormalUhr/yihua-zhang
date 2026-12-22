@@ -35,6 +35,11 @@ layout: base
       <p class="excerpt">{{ essay.summary }}</p>
     </section>
   </main>
+  {%- if site.visitor_map %}
+  <footer class="footer">
+    {% include visitor-map.html %}
+  </footer>
+  {%- endif %}
 </div>
 {%- if site.effects.size > 0 %}
 <script>{% include home-effects.js %}</script>

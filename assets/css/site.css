@@ -670,6 +670,40 @@ ol {
   color: var(--color-accent);
 }
 
+/* The visitor map at the bottom of every page. The MapMyVisitors script
+   makes the map as wide as this element when the page loads. */
+.visitor-map {
+  width: min(100%, 300px);
+}
+
+.footer .links + .visitor-map {
+  margin-top: 1.5rem;
+}
+
+/* On the homepage the footer holds only the visitor map. While the map is
+   missing, for example because a browser extension blocks it, the divider
+   stays hidden. */
+.page-home .footer:not(:has(#mapmyvisitors-widget)) {
+  border-top-color: transparent;
+}
+
+.visitor-map .mpmvs {
+  font-family: var(--font-body);
+}
+
+/* The background image of the map has two zoom buttons drawn in its
+   bottom left corner. They do nothing, so a patch of the page color
+   covers them. */
+.visitor-map .mapmyvisitors-map::after {
+  content: "";
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  width: 24px;
+  height: 40px;
+  background: var(--color-background);
+}
+
 /* ==========================================================================
    Motion effects. An effect is on while its name is listed under `effects`
    in _config.yml, which adds a matching fx- class to <html>. None of them
@@ -789,6 +823,10 @@ ol {
 
   .fx-entrance.first-visit .section + .section {
     animation-delay: calc(var(--entrance-rest-delay) + 0.3s);
+  }
+
+  .fx-entrance.first-visit .footer {
+    animation: fx-rise-in 0.8s cubic-bezier(0.22, 1, 0.36, 1) calc(var(--entrance-rest-delay) + 0.45s) backwards;
   }
 
   /* The intro streams in. It stays hidden until the script has split it
