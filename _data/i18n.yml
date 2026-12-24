@@ -3,6 +3,8 @@
 # In `qr_alt`, %s stands for the label of a link that shows a QR code.
 # In `visit_note`, %s stands for a link to the privacy policy of
 # MapMyVisitors.
+# In `ai_translation_note`, %s stands for a link to the original page in the
+# other language, and `original_label` is the text of that link.
 
 en:
   html_lang: en
@@ -19,6 +21,8 @@ en:
   close: Close
   photo_alt: Photo of Yihua Zhang
   visit_note: This site counts visits with %s.
+  ai_translation_note: Translated from the %s with AI.
+  original_label: Chinese original
 
 zh:
   html_lang: zh-Hans
@@ -35,3 +39,5 @@ zh:
   close: 关闭
   photo_alt: 张逸骅的照片
   visit_note: 本站使用 %s 统计访问量。
+  ai_translation_note: 本文用 AI 译自%s。
+  original_label: 英文原文

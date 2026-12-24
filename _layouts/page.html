@@ -11,6 +11,11 @@ layout: base
   <main>
     <article>
       <h1 class="page-title">{{ page.title }}</h1>
+      {%- if page.ai_translation %}
+      {%- include translation.html %}
+      {%- capture original -%}<a href="{{ translation.url | relative_url }}" hreflang="{{ site.data.i18n[translation_lang].html_lang }}">{{ t.original_label }}</a>{%- endcapture %}
+      <p class="translation-note">{{ t.ai_translation_note | replace: "%s", original }}</p>
+      {%- endif %}
       <div class="prose">
         {{ content }}
       </div>

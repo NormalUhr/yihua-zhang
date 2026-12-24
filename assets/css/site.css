@@ -607,6 +607,14 @@ ol {
   text-wrap: balance;
 }
 
+/* The note below the title of a page that was translated with AI */
+.translation-note {
+  margin-top: clamp(0.75rem, 0.6587rem + 0.3745vw, 1rem);
+  color: var(--color-secondary);
+  font-size: var(--size-small);
+  text-wrap: balance;
+}
+
 .prose {
   margin-top: clamp(2rem, 1.6348rem + 1.4981vw, 3rem);
   font-size: var(--size-body);
@@ -680,14 +688,16 @@ ol {
   margin-top: 1rem;
 }
 
-.visit-note a {
+.visit-note a,
+.translation-note a {
   text-decoration: underline;
   text-decoration-thickness: 1px;
   text-underline-offset: 0.22em;
   text-decoration-color: var(--color-text-underline);
 }
 
-.visit-note a:hover {
+.visit-note a:hover,
+.translation-note a:hover {
   color: var(--color-accent);
   text-decoration-color: var(--color-accent-underline);
 }

@@ -1,7 +1,8 @@
 ---
 layout: page
 title: Why I Don’t Feel Like Writing Papers Anymore
-summary: I am tired of writing for reviewers instead of my readers. A blog lets me explain the idea the way I actually want to explain it.
+summary: I am tired of writing for reviewers instead of my readers.
+ai_translation: true
 ---
 
 I once wrote [an entire blog post about KL divergence](https://normaluhr.github.io/en/p/kl-gradient/) just to answer one question. Say you’re training a model with RL. You find an unbiased estimator of the KL divergence and add it to your loss. Is the resulting gradient estimate unbiased too? That was it. I was perfectly happy to ramble on about that one question for ten pages.

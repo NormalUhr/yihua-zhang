@@ -84,6 +84,7 @@ The essay is the Markdown body of `why-i-write/index.md` and `zh/why-i-write/ind
 - The last paragraph has extra space above it.
 - The `title` in the front matter is also the heading of the last section of the homepage.
 - The `summary` in the front matter is the excerpt on the homepage and the description for search engines.
+- `ai_translation: true` in the front matter puts a note below the title that says the page was translated with AI and links to the same page in the other language. The text of the note is `ai_translation_note` and `original_label` in `_data/i18n.yml`.
 
 The language switch links two pages whose paths differ only by the `/zh` prefix. A new page therefore needs two files, for example `notes/index.md` and `zh/notes/index.md`, each with `layout: page` and a `title`.
 
