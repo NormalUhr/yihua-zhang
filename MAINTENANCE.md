@@ -80,7 +80,7 @@ To feature a new article, add its entry at the top of the file. The homepage the
 
 The essay is the Markdown body of `why-i-write/index.md` and `zh/why-i-write/index.md`.
 
-- To set the first paragraph apart as an opening sentence in a larger size, put `{: .opening}` on the line right below it. The English essay does this, and its opening sentence is wrapped in asterisks to make it italic.
+- To set the first paragraph apart as an opening sentence in a larger size, put `{: .opening}` on the line right below it. To make that sentence italic, wrap it in asterisks.
 - The last paragraph has extra space above it.
 - The `title` in the front matter is also the heading of the last section of the homepage.
 - The `summary` in the front matter is the excerpt on the homepage and the description for search engines.
